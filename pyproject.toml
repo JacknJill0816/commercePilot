@@ -1,0 +1,11 @@
+[project]
+name = "commercePilot"
+version = "0.0.1.dev0"
+description = "E-commerce product trend tracking and market analysis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]

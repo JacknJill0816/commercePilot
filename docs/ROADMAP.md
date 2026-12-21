@@ -16,11 +16,11 @@
 
 ## M1 — Development Environment
 
-- [ ] Configure Python environment.
-- [ ] Create virtual environment.
-- [ ] Configure dependency management.
-- [ ] Configure pytest.
-- [ ] Verify development environment.
+- [x] Configure Python environment.
+- [x] Create virtual environment.
+- [x] Configure dependency management.
+- [x] Configure pytest.
+- [x] Verify development environment.
 
 ## M2 — Data Sources and Platform Adapters
 
