@@ -24,11 +24,11 @@
 
 ## M2 — Data Sources and Platform Adapters
 
-- [ ] Evaluate authorised TikTok Shop data sources.
-- [ ] Define standardised product data model.
-- [ ] Prepare simulated datasets.
-- [ ] Implement platform adapter.
-- [ ] Implement data validation and cleaning.
+- [x] Evaluate authorised TikTok Shop data sources.
+- [x] Define standardised product data model.
+- [x] Prepare simulated datasets.
+- [x] Implement platform adapter.
+- [x] Implement data validation and cleaning.
 
 ## M3 — Database and Historical Data
 

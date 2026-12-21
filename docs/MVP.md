@@ -35,17 +35,40 @@ identify emerging product trends.
 
 Transform incoming records into a consistent schema.
 
-Proposed product fields:
+The [standardised models](../backend/commercepilot/models.py) are immutable
+dataclasses constructed with named arguments. Required text fields must
+be nonempty and free of leading or trailing whitespace.
 
-- Product ID
-- Product name
-- Category
-- Platform
-- Market
-- Currency
-- Price
-- Sales count, when available
-- Observation timestamp
+**Product** represents a listing. Its identity, equality and hash use
+`(platform, market, product_id)`. Platform and ID are case-sensitive strings.
+IDs preserve leading zeros. Changes to `name` or `category` preserve identity.
+Market codes use two uppercase ASCII letters (initially PH, TH and MY).
+
+**ProductObservation** references a `Product` through `product`. Read
+`observation.product.identity` to group snapshots. Each snapshot requires:
+
+- `observed_at`, a timezone-aware datetime for the measurement time.
+- `price`, a finite, nonnegative Decimal. Zero requires an observed zero
+  price. A missing price cannot form a complete V0.0.1 snapshot.
+- `currency`, three uppercase ASCII letters. Code checks validate format
+  only, allowing other platforms and currencies without model changes.
+- `data_source`, a source label, and `is_simulated`, an explicit boolean.
+  Keep simulated and real observations separate even for matching identities.
+
+Two independent measurements default to `None` when unavailable:
+
+- `sales_count` means **cumulative units sold** as of `observed_at` in
+  V0.0.1. It accepts whole numbers starting at zero. Leave it unavailable
+  for order counts, interval totals or unclear counter definitions.
+- `ranking` is the source's position in a list, starting at 1. It is
+  independent of the trend ranking the pipeline will later calculate.
+
+Neither measurement accepts a GMV range. Follow the
+[metric interpretation rules](DATA_SOURCES.md#metric-interpretation).
+Models validate individual records. [Observation cleaning](ARCHITECTURE.md#32-data-processing)
+removes exact duplicates and rejects the entire batch on the first
+conflicting observation. Possible counter resets and currency changes
+produce warnings without removing observations.
 
 ### 4.3 Data Storage
 

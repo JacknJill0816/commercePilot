@@ -1,0 +1,946 @@
+[
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "001",
+      "name": "Lumafern Pebble Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 10,
+    "ranking": 12,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "001",
+      "name": "Lumafern Pebble Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 22,
+    "ranking": 9,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "001",
+      "name": "Lumafern Pebble Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 49,
+    "ranking": 6,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "001",
+      "name": "Lumafern Pebble Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 91,
+    "ranking": 4,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "001",
+      "name": "Lumafern Pebble Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 156,
+    "ranking": 1,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "002",
+      "name": "Lumafern Pebble Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "180.00",
+    "currency": "PHP",
+    "sales_count": 41,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "002",
+      "name": "Lumafern Pebble Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "180.00",
+    "currency": "PHP",
+    "sales_count": 42,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "002",
+      "name": "Lumafern Pebble Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "180.00",
+    "currency": "PHP",
+    "sales_count": 43,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "002",
+      "name": "Lumafern Pebble Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "180.00",
+    "currency": "PHP",
+    "sales_count": 44,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "003",
+      "name": "Lumafern Pebble Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "95.00",
+    "currency": "PHP",
+    "sales_count": 19,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "003",
+      "name": "Lumafern Pebble Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "95.00",
+    "currency": "PHP",
+    "sales_count": 19,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "003",
+      "name": "Lumafern Pebble Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "95.00",
+    "currency": "PHP",
+    "sales_count": 19,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "003",
+      "name": "Lumafern Pebble Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "95.00",
+    "currency": "PHP",
+    "sales_count": 19,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "003",
+      "name": "Lumafern Pebble Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "95.00",
+    "currency": "PHP",
+    "sales_count": 19,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "004",
+      "name": "Lumafern Pebble Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "210.00",
+    "currency": "PHP",
+    "sales_count": 0,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "004",
+      "name": "Lumafern Pebble Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "210.00",
+    "currency": "PHP",
+    "sales_count": 0,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "004",
+      "name": "Lumafern Pebble Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "210.00",
+    "currency": "PHP",
+    "sales_count": 2,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "004",
+      "name": "Lumafern Pebble Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "210.00",
+    "currency": "PHP",
+    "sales_count": 4,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "004",
+      "name": "Lumafern Pebble Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "210.00",
+    "currency": "PHP",
+    "sales_count": 7,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "001",
+      "name": "Mosswhirl Cloud Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-01T12:00:00+07:00",
+    "price": "240.00",
+    "currency": "THB",
+    "sales_count": 5,
+    "ranking": 12,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "001",
+      "name": "Mosswhirl Cloud Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-02T12:00:00+07:00",
+    "price": "240.00",
+    "currency": "THB",
+    "sales_count": 15,
+    "ranking": 9,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "001",
+      "name": "Mosswhirl Cloud Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-03T12:00:00+07:00",
+    "price": "240.00",
+    "currency": "THB",
+    "sales_count": 36,
+    "ranking": 6,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "001",
+      "name": "Mosswhirl Cloud Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-04T12:00:00+07:00",
+    "price": "240.00",
+    "currency": "THB",
+    "sales_count": 74,
+    "ranking": 4,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "001",
+      "name": "Mosswhirl Cloud Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-05T12:00:00+07:00",
+    "price": "240.00",
+    "currency": "THB",
+    "sales_count": 132,
+    "ranking": 1,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "002",
+      "name": "Mosswhirl Cloud Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-01T12:00:00+07:00",
+    "price": "115.00",
+    "currency": "THB",
+    "sales_count": 30,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "002",
+      "name": "Mosswhirl Cloud Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-02T12:00:00+07:00",
+    "price": "115.00",
+    "currency": "THB",
+    "sales_count": 31,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "002",
+      "name": "Mosswhirl Cloud Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-03T12:00:00+07:00",
+    "price": "115.00",
+    "currency": "THB",
+    "sales_count": 32,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "002",
+      "name": "Mosswhirl Cloud Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-04T12:00:00+07:00",
+    "price": "115.00",
+    "currency": "THB",
+    "sales_count": 33,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "002",
+      "name": "Mosswhirl Cloud Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-05T12:00:00+07:00",
+    "price": "115.00",
+    "currency": "THB",
+    "sales_count": 34,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "003",
+      "name": "Mosswhirl Cloud Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-01T12:00:00+07:00",
+    "price": "70.00",
+    "currency": "THB",
+    "sales_count": 11,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "003",
+      "name": "Mosswhirl Cloud Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-02T12:00:00+07:00",
+    "price": "70.00",
+    "currency": "THB",
+    "sales_count": 11,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "003",
+      "name": "Mosswhirl Cloud Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-03T12:00:00+07:00",
+    "price": "70.00",
+    "currency": "THB",
+    "sales_count": 11,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "003",
+      "name": "Mosswhirl Cloud Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-04T12:00:00+07:00",
+    "price": "70.00",
+    "currency": "THB",
+    "sales_count": 11,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "003",
+      "name": "Mosswhirl Cloud Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-05T12:00:00+07:00",
+    "price": "70.00",
+    "currency": "THB",
+    "sales_count": 11,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "004",
+      "name": "Mosswhirl Cloud Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-01T12:00:00+07:00",
+    "price": "149.00",
+    "currency": "THB",
+    "sales_count": 0,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "004",
+      "name": "Mosswhirl Cloud Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-02T12:00:00+07:00",
+    "price": "149.00",
+    "currency": "THB",
+    "sales_count": 1,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "004",
+      "name": "Mosswhirl Cloud Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-03T12:00:00+07:00",
+    "price": "149.00",
+    "currency": "THB",
+    "sales_count": 1,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "004",
+      "name": "Mosswhirl Cloud Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-04T12:00:00+07:00",
+    "price": "149.00",
+    "currency": "THB",
+    "sales_count": 3,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "TH",
+      "product_id": "004",
+      "name": "Mosswhirl Cloud Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-05T12:00:00+07:00",
+    "price": "149.00",
+    "currency": "THB",
+    "sales_count": 5,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "001",
+      "name": "Pipglow Orbit Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "35.00",
+    "currency": "MYR",
+    "sales_count": 8,
+    "ranking": 12,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "001",
+      "name": "Pipglow Orbit Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "35.00",
+    "currency": "MYR",
+    "sales_count": 19,
+    "ranking": 9,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "001",
+      "name": "Pipglow Orbit Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "35.00",
+    "currency": "MYR",
+    "sales_count": 40,
+    "ranking": 6,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "001",
+      "name": "Pipglow Orbit Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "35.00",
+    "currency": "MYR",
+    "sales_count": 88,
+    "ranking": 4,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "001",
+      "name": "Pipglow Orbit Lamp",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "35.00",
+    "currency": "MYR",
+    "sales_count": 164,
+    "ranking": 1,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "002",
+      "name": "Pipglow Orbit Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "18.00",
+    "currency": "MYR",
+    "sales_count": 52,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "002",
+      "name": "Pipglow Orbit Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "18.00",
+    "currency": "MYR",
+    "sales_count": 53,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "002",
+      "name": "Pipglow Orbit Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "18.00",
+    "currency": "MYR",
+    "sales_count": 54,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "002",
+      "name": "Pipglow Orbit Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "18.00",
+    "currency": "MYR",
+    "sales_count": 54,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "002",
+      "name": "Pipglow Orbit Pouch",
+      "category": "Accessories"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "18.00",
+    "currency": "MYR",
+    "sales_count": 55,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "003",
+      "name": "Pipglow Orbit Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "9.00",
+    "currency": "MYR",
+    "sales_count": 27,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "003",
+      "name": "Pipglow Orbit Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "9.00",
+    "currency": "MYR",
+    "sales_count": 27,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "003",
+      "name": "Pipglow Orbit Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "9.00",
+    "currency": "MYR",
+    "sales_count": null,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "003",
+      "name": "Pipglow Orbit Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "9.00",
+    "currency": "MYR",
+    "sales_count": 27,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "003",
+      "name": "Pipglow Orbit Clip",
+      "category": "Stationery"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "9.00",
+    "currency": "MYR",
+    "sales_count": 27,
+    "ranking": 18,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "004",
+      "name": "Pipglow Orbit Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "22.00",
+    "currency": "MYR",
+    "sales_count": 0,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "004",
+      "name": "Pipglow Orbit Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "22.00",
+    "currency": "MYR",
+    "sales_count": 0,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "004",
+      "name": "Pipglow Orbit Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "22.00",
+    "currency": "MYR",
+    "sales_count": 1,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "004",
+      "name": "Pipglow Orbit Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "22.00",
+    "currency": "MYR",
+    "sales_count": 2,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "MY",
+      "product_id": "004",
+      "name": "Pipglow Orbit Cup",
+      "category": "Kitchen"
+    },
+    "observed_at": "2026-01-05T12:00:00+08:00",
+    "price": "22.00",
+    "currency": "MYR",
+    "sales_count": 6,
+    "ranking": null,
+    "data_source": "simulated_sample",
+    "is_simulated": true
+  }
+]

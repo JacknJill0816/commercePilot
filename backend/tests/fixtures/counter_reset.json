@@ -1,0 +1,66 @@
+[
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "reset",
+      "name": "Test Lamp reset",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-01T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 48,
+    "ranking": 12,
+    "data_source": "simulated_fixture",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "reset",
+      "name": "Test Lamp reset",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-02T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 51,
+    "ranking": 9,
+    "data_source": "simulated_fixture",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "reset",
+      "name": "Test Lamp reset",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-03T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 0,
+    "ranking": 6,
+    "data_source": "simulated_fixture",
+    "is_simulated": true
+  },
+  {
+    "product": {
+      "platform": "simulated",
+      "market": "PH",
+      "product_id": "reset",
+      "name": "Test Lamp reset",
+      "category": "Lighting"
+    },
+    "observed_at": "2026-01-04T12:00:00+08:00",
+    "price": "320.00",
+    "currency": "PHP",
+    "sales_count": 2,
+    "ranking": 4,
+    "data_source": "simulated_fixture",
+    "is_simulated": true
+  }
+]
