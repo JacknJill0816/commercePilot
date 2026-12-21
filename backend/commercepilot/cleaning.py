@@ -70,6 +70,14 @@ class ObservationConflictError(ValueError):
         )
 
 
+def check_matching_payload(
+    first: ProductObservation, incoming: ProductObservation
+) -> None:
+    """Reject differing payloads after the caller has matched identities."""
+    if _payload(first) != _payload(incoming):
+        raise ObservationConflictError(first, incoming)
+
+
 def clean_observations(
     observations: Iterable[ProductObservation],
 ) -> tuple[list[ProductObservation], CleaningReport]:
@@ -80,9 +88,8 @@ def clean_observations(
         key = _identity(row)
         if key not in unique:
             unique[key] = row
-        elif _payload(unique[key]) != _payload(row):
-            raise ObservationConflictError(unique[key], row)
         else:
+            check_matching_payload(unique[key], row)
             report.duplicates_removed += 1
 
     cleaned = [unique[key] for key in sorted(unique)]

@@ -59,6 +59,25 @@ Calling the environment's interpreter directly avoids activation and
 PowerShell execution policy changes. Pytest uses `pyproject.toml` to find
 tests in `backend/tests` and import the local package from `backend`.
 
+## Import the simulated history
+
+After setup, run this from the repository root in PowerShell.
+
+```powershell
+Push-Location backend
+try {
+    ..\.venv\Scripts\python.exe -m commercepilot.ingestion
+} finally {
+    Pop-Location
+}
+```
+
+The command loads the [fictional sample](data/sample/README.md) into
+`data/local/commercepilot.db`. Git ignores this local file. An empty database
+receives 12 products and 59 observations. Running the command again skips
+all 59 stored matches. See the [ingestion checks](docs/DATABASE_SCHEMA.md#local-simulated-ingestion)
+for the verified results and duplicate counts.
+
 ## Project Status
 
 Currently in the initial planning and development stage.

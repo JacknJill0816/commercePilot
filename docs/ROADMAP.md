@@ -32,11 +32,11 @@
 
 ## M3 — Database and Historical Data
 
-- [ ] Design SQLite database schema.
-- [ ] Implement database connection.
-- [ ] Implement product repositories.
-- [ ] Store historical product observations.
-- [ ] Implement product and market queries.
+- [x] Design SQLite database schema.
+- [x] Implement database connection.
+- [x] Implement product repositories.
+- [x] Store historical product observations.
+- [x] Implement product and market queries.
 
 ## M4 — Trend Analytics and Testing
 
