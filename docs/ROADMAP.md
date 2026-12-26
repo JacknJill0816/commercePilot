@@ -40,13 +40,13 @@
 
 ## M4 — Trend Analytics and Testing
 
-- [ ] Define product trend metrics.
-- [ ] Implement growth calculations.
-- [ ] Implement market filtering.
-- [ ] Implement product ranking.
-- [ ] Build command-line interface.
-- [ ] Write unit and integration tests.
-- [ ] Validate the complete data pipeline.
+- [x] Define product trend metrics.
+- [x] Implement growth calculations.
+- [x] Implement market filtering.
+- [x] Implement product ranking.
+- [x] Build command-line interface.
+- [x] Write unit and integration tests.
+- [x] Validate the complete data pipeline.
 
 ### Release: V0.0.1
 

@@ -1,6 +1,6 @@
 [project]
 name = "commercePilot"
-version = "0.0.1.dev0"
+version = "0.0.1"
 description = "E-commerce product trend tracking and market analysis"
 readme = "README.md"
 requires-python = ">=3.12"

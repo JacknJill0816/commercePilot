@@ -1,9 +1,9 @@
 # commercePilot
 
-An AI-powered e-commerce intelligence platform designed
-to help businesses track product trends, analyse market
-data, and make informed commercial decisions across
-multiple e-commerce platforms.
+commercePilot V0.0.1 is a local Python CLI for exploring historical
+product trends in the Philippines, Thailand and Malaysia. It uses
+fictional observations stored in SQLite. The rankings demonstrate
+the software workflow and provide no evidence of real market demand.
 
 ## Project Objectives
 
@@ -19,10 +19,10 @@ multiple e-commerce platforms.
 - Markets: Philippines, Thailand, and Malaysia
 - Future support for additional e-commerce platforms.
 
-## Technology Stack
+## Technology Stack and Future Plans
 
-- Backend: Python, FastAPI
-- Frontend: React, TypeScript
+- Backend: Python (FastAPI planned)
+- Frontend: React and TypeScript (planned)
 - Database: SQLite, PostgreSQL (planned)
 - AI Agent Framework: LangGraph (under evaluation)
 - Architecture: Modular Monolith
@@ -78,9 +78,47 @@ receives 12 products and 59 observations. Running the command again skips
 all 59 stored matches. See the [ingestion checks](docs/DATABASE_SCHEMA.md#local-simulated-ingestion)
 for the verified results and duplicate counts.
 
+## Rank simulated products
+
+Import the sample once using the preceding instructions. From the
+repository root, run these PowerShell examples for 1–5 January 2026.
+The last example limits the display to two products and supplies the
+database path explicitly.
+
+```powershell
+Push-Location backend
+try {
+    ..\.venv\Scripts\python.exe -m commercepilot.cli rank --market PH --start 2026-01-01T00:00:00+08:00 --end 2026-01-06T00:00:00+08:00
+    ..\.venv\Scripts\python.exe -m commercepilot.cli rank --market TH --start 2026-01-01T00:00:00+07:00 --end 2026-01-06T00:00:00+07:00
+    ..\.venv\Scripts\python.exe -m commercepilot.cli rank --market MY --start 2026-01-01T00:00:00+08:00 --end 2026-01-06T00:00:00+08:00 --top 2 --database ..\data\local\commercepilot.db
+} finally {
+    Pop-Location
+}
+```
+
+The command opens an existing database read-only. It selects only
+`simulated_sample` observations on the `simulated` platform with the
+simulation flag set. Both timestamps require an offset or Z. The start
+is inclusive and the end is exclusive. Output shows the UTC window.
+
+Positions follow the [historical ranking policy](docs/TREND_METRICS.md).
+Names come from the latest observation in the window. Units shows the
+absolute increase in cumulative units sold. Growth is the percentage
+increase, shown as N/A for a zero baseline. Coverage shows valid sales
+counts / recorded rows / scheduled slots. Only the default demonstration
+database has a documented schedule, at local noon on 1–5 January 2026.
+For another database or a window extending beyond those local dates,
+the third value is N/A. The first two counts still reflect actual rows.
+
+Omit `--top` to see all eligible products. A positive limit affects only
+the displayed ranking. Excluded products and reasons remain visible.
+Exit codes are 0 for a successful query (including empty results), 1 for
+database or data errors, and 2 for invalid arguments.
+
 ## Project Status
 
-Currently in the initial planning and development stage.
+V0.0.1 is the local simulated MVP. See the [acceptance record](docs/TESTING.md)
+for verified behaviour and limitations. No live TikTok Shop access is required.
 
 ## Long-term Vision
 
